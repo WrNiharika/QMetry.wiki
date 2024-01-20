@@ -1,21 +1,19 @@
 # Table of Contents
-
-|1| Abstract|
--- | ---
-|2| Pre-requisites|
-|3| Introduction|
-|4| Significance of QMetry Quality Analytics Reports|
-|5| Functionalities of QMetry Quality Analytics Reports|
-|5.1| Create Custom Reports with QMetry Insights|
-|5.1.1| Create Custom Reports on QMetry for Business Users|
-|5.1.2| Create Custom Reports on Qmetry for Technical Users |
-|5.2| View Reports on Qmetry Custom Gadget|
-|5.2.1| Update/Edit/Change Reports on Qmetry Custom Gadget|
-|5.2.2| Share Reports on Qmetry Custom Gadget|
-|5.3| Create new custom dashboards with Qmetry Custom Dashboard|
-|5.3.1| Scheduling a dashboard with Qmetry Custom Dashboard|
-|5.3.2| Sharing a dashboard with Qmetry Custom Dashboard|
-|6| Conclusion|
+1. [Abstract](#Absract)
+2. [Pre-requisites](Pre-requisites)
+3. [Introduction](Introduction)
+4. [Significance of QMetry Quality Analytics Reports](Significance-of-QMetry-Quality-Analytics-Reports)
+5. [Functionalities of QMetry Quality Analytics Reports](Functionalities-of-QMetry-Quality-Analytics-Reports)
+6. [Create Custom Reports with QMetry Insights](Create-Custom-Reports-with-QMetry-Insights)
+7. [Create Custom Reports on QMetry for Business Users](Create-Custom-Reports-on-QMetry-for-Business-Users)
+8. [Create Custom Reports on Qmetry for Technical Users](Create-Custom-Reports-on-Qmetry-for-Technical-Users)
+9. [View Reports on Qmetry Custom Gadget](View-Reports-on-Qmetry-Custom-Gadget)
+10. [Update/Edit/Change Reports on Qmetry Custom Gadget](Update/Edit/Change-Reports-on-Qmetry-Custom-Gadget)
+11. [Share Reports on Qmetry Custom Gadget](Share-Reports-on-Qmetry-Custom-Gadget)
+12. [Create new custom dashboards with Qmetry Custom Dashboard](Create-new-custom-dashboards-with-Qmetry-Custom-Dashboard)
+13. [Scheduling a dashboard with Qmetry Custom Dashboard](Scheduling-a-dashboard-with-Qmetry-Custom-Dashboard)
+14. [Sharing a dashboard with Qmetry Custom Dashboard](Sharing-a-dashboard-with-Qmetry-Custom-Dashboard)
+15. [Conclusion](Conclusion)
 
 # Abstract 
 
