@@ -1,19 +1,25 @@
 # Table of Contents
-1. [Abstract](#Absract)
-2. [Pre-requisites](Pre-requisites)
-3. [Introduction](Introduction)
-4. [Significance of QMetry Quality Analytics Reports](Significance-of-QMetry-Quality-Analytics-Reports)
-5. [Functionalities of QMetry Quality Analytics Reports](Functionalities-of-QMetry-Quality-Analytics-Reports)
-6. [Create Custom Reports with QMetry Insights](Create-Custom-Reports-with-QMetry-Insights)
-7. [Create Custom Reports on QMetry for Business Users](Create-Custom-Reports-on-QMetry-for-Business-Users)
-8. [Create Custom Reports on Qmetry for Technical Users](Create-Custom-Reports-on-Qmetry-for-Technical-Users)
-9. [View Reports on Qmetry Custom Gadget](View-Reports-on-Qmetry-Custom-Gadget)
-10. [Update/Edit/Change Reports on Qmetry Custom Gadget](Update/Edit/Change-Reports-on-Qmetry-Custom-Gadget)
-11. [Share Reports on Qmetry Custom Gadget](Share-Reports-on-Qmetry-Custom-Gadget)
-12. [Create new custom dashboards with Qmetry Custom Dashboard](Create-new-custom-dashboards-with-Qmetry-Custom-Dashboard)
-13. [Scheduling a dashboard with Qmetry Custom Dashboard](Scheduling-a-dashboard-with-Qmetry-Custom-Dashboard)
-14. [Sharing a dashboard with Qmetry Custom Dashboard](Sharing-a-dashboard-with-Qmetry-Custom-Dashboard)
-15. [Conclusion](Conclusion)
+1. [Abstract](#abstract)
+2. [Pre-requisites](#Pre-requisites)
+3. [Introduction](#Introduction)
+4. [Significance of QMetry Quality Analytics Reports](#Significance-of-QMetry-Quality-Analytics-Reports)
+5. [Functionalities of QMetry Quality Analytics Reports](#Functionalities-of-QMetry-Quality-Analytics-Reports)
+6. [Create Custom Reports with QMetry Insights](#1Create-Custom-Reports-with-QMetry-Insights)
+7. [Create Custom Reports on QMetry for Business Users](#11Create-Custom-Reports-on-QMetry-for-Business-Users)
+8. [Create Custom Reports on Qmetry for Technical Users](#12Create-Custom-Reports-on-Qmetry-for-Technical-Users)
+9. [View Reports on Qmetry Custom Gadget](#2View-Reports-on-Qmetry-Custom-Gadget)
+10. [Update/Edit/Change Reports on Qmetry Custom Gadget](#21Update/Edit/Change-Reports-on-Qmetry-Custom-Gadget)
+11. [Share Reports on Qmetry Custom Gadget](#22Share-Reports-on-Qmetry-Custom-Gadget)
+12. [Create new custom dashboards with Qmetry Custom Dashboard](#3Create-new-custom-dashboards-with-Qmetry-Custom-Dashboard)
+13. [Scheduling a dashboard with Qmetry Custom Dashboard](#31Scheduling-a-dashboard-with-Qmetry-Custom-Dashboard)
+14. [Sharing a dashboard with Qmetry Custom Dashboard](#32Sharing-a-dashboard-with-Qmetry-Custom-Dashboard)
+15. [Conclusion](#Conclusion)
+
+<div align = "left">
+<a href = "[https://https://www.youtube.com/watch?v=l74p8YZFRSI">
+<img src = "[https://img.youtube.com/watch?v=l74p8YZFRSI](https://urldefense.com/v3/__https:/www.youtube.com/watch?v=l74p8YZFRSI__;!!EWETVAMtCZQyTG4!X7VwOpS3fQShtpI5HuzPnFCv8QpjfKRJstykZuG0buzGJVRUtm9iF6fDM5pMsCXJAMketwUWF8qIEioAtN5YBA5GeCc$)">
+</a>
+</div>
 
 # Abstract 
 
