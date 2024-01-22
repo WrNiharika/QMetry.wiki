@@ -4,9 +4,9 @@
 3. [Introduction](#Introduction)
 4. [Significance of QMetry Quality Analytics Reports](#Significance-of-QMetry-Quality-Analytics-Reports)
 5. [Functionalities of QMetry Quality Analytics Reports](#Functionalities-of-QMetry-Quality-Analytics-Reports)
-6. [Create Custom Reports with QMetry Insights](#1Create-Custom-Reports-with-QMetry-Insights)
-7. [Create Custom Reports on QMetry for Business Users](#11Create-Custom-Reports-on-QMetry-for-Business-Users)
-8. [Create Custom Reports on Qmetry for Technical Users](#12Create-Custom-Reports-on-Qmetry-for-Technical-Users)
+* [Create Custom Reports with QMetry Insights](#1Create-Custom-Reports-with-QMetry-Insights)
+* [Create Custom Reports on QMetry for Business Users](#11Create-Custom-Reports-on-QMetry-for-Business-Users)
+* [Create Custom Reports on Qmetry for Technical Users](#12Create-Custom-Reports-on-Qmetry-for-Technical-Users)
 9. [View Reports on Qmetry Custom Gadget](#2View-Reports-on-Qmetry-Custom-Gadget)
 10. [Update/Edit/Change Reports on Qmetry Custom Gadget](#21Update/Edit/Change-Reports-on-Qmetry-Custom-Gadget)
 11. [Share Reports on Qmetry Custom Gadget](#22Share-Reports-on-Qmetry-Custom-Gadget)
@@ -15,11 +15,7 @@
 14. [Sharing a dashboard with Qmetry Custom Dashboard](#32Sharing-a-dashboard-with-Qmetry-Custom-Dashboard)
 15. [Conclusion](#Conclusion)
 
-<div align = "left">
-<a href="https://www.youtube.com/watch?v=l74p8YZFRSI" target="_blank">
- <img src="http://img.youtube.com/vi/v=l74p8YZFRSI.jpg" width="240" height="180" border="10" />
-</a>
-</div>
+
 
 # Abstract 
 
@@ -33,6 +29,13 @@ Download and Install QMetry v 8.6.
 
 Quality assurance in software development is paramount for the delivery of top-notch products to end-users. QMetry Quality Analytics Reports are a powerful tool for monitoring, analysing, and optimising software testing and quality management processes. The tool offers actionable insights, comprehensive metrics, and streamlined reporting mechanisms. 
 Grounded in industry best practices, QMetry delivers exceptional system reports, ensuring optimal performance and adherence to quality standards.
+
+<div align = "left">
+<a href="https://www.youtube.com/watch?v=l74p8YZFRSI" target="_blank">
+ <img src="http://img.youtube.com/vi/v=l74p8YZFRSI/hqdefault.jpg" alt="Watch the video"/>
+</a>
+</div>
+
 
 # Significance of QMetry Quality Analytics Reports
 
@@ -133,7 +136,7 @@ Initially, when a gadget is created, it is private; however, once shared with ot
 
 Qmetry Custom Dashboard UI has two sections – 
 
-* **My Dashboard **– List of all the dashboards that the user has created. (view/edit)
+* **My Dashboard** – List of all the dashboards that the user has created. (view/edit)
 * **Share Dashboard** – List of dashboards shared by other users. (view-only)
 
 Steps to create a new custom dashboard – 
