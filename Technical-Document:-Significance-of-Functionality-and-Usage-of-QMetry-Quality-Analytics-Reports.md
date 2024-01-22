@@ -16,8 +16,8 @@
 15. [Conclusion](#Conclusion)
 
 <div align = "left">
-<a href = "[https://https://www.youtube.com/watch?v=l74p8YZFRSI">
-<img src = "[https://img.youtube.com/watch?v=l74p8YZFRSI](https://urldefense.com/v3/__https:/www.youtube.com/watch?v=l74p8YZFRSI__;!!EWETVAMtCZQyTG4!X7VwOpS3fQShtpI5HuzPnFCv8QpjfKRJstykZuG0buzGJVRUtm9iF6fDM5pMsCXJAMketwUWF8qIEioAtN5YBA5GeCc$)">
+<a href="https://www.youtube.com/watch?v=l74p8YZFRSI" target="_blank">
+ <img src="http://img.youtube.com/vi/v=l74p8YZFRSI.jpg" width="240" height="180" border="10" />
 </a>
 </div>
 
